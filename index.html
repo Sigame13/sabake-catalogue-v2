@@ -1,50 +1,38 @@
-/* ==========================================================
-   ÉDITIONS SABAKÉ — données du catalogue
-   Pour ajouter un livre : copiez un bloc { ... } dans LIVRES,
-   changez les champs, puis enregistrez le fichier sur GitHub.
-   Catégories autorisées : Roman, Poésie, Essai, Jeunesse, Culture
-   ========================================================== */
+/* ============================================================
+   ÉDITIONS SABAKÉ : DONNÉES DU CATALOGUE
+   C'est le seul fichier à modifier pour mettre le site à jour.
+   ============================================================ */
 
-const SABAKE = {
-  nom: "Éditions Sabaké",
-  ligne: "Littératures africaines",
-  email: "sabake.ed.livre@gmail.com",
-  telephone: "+223 70 73 99 99",
-  whatsapp: "22370739999", // numéro sans « + » ni espaces
-  facebook: "https://web.facebook.com/profile.php?id=61595759910136"
+/* 1. COORDONNÉES
+   Laissez "" pour masquer une information. */
+const CONTACT = {
+  email: "",          // ex. "contact@votre-domaine.com"
+  telephone: "",      // ex. "+223 00 00 00 00"
+  adresse: "",        // ex. "Bamako, Mali"
+  facebook: "https://www.facebook.com/profile.php?id=61595759910136"
 };
 
-const CATEGORIES = ["Roman", "Poésie", "Essai", "Jeunesse", "Culture"];
+/* 2. LIVRES
+   Pour ajouter un livre, copiez un bloc { ... }, collez-le à la suite
+   (sans oublier la virgule entre deux blocs) et modifiez les valeurs.
 
+   categorie : Roman, Poésie, Essai, Jeunesse ou Culture
+   couverture : chemin de l'image (ex. "images/mon-livre.jpg"), ou "" si aucune
+   annee, pages, isbn, prix : facultatifs, laissez "" si inconnus
+
+   MODÈLE À COPIER :
+   {
+     titre: "Titre du livre",
+     auteur: "Prénom Nom",
+     categorie: "Roman",
+     resume: "Résumé de 40 à 70 mots.",
+     couverture: "",
+     annee: "",
+     pages: "",
+     isbn: "",
+     prix: ""
+   },
+*/
 const LIVRES = [
-  {
-    id: "chants-saheliens-des-damnes",
-    titre: "Les Chants sahéliens des Damnés",
-    auteur: "Dr Sigame Boubacar Maïga",
-    categorie: "Essai",
-    isbn: "978-99952-942-8-1",
-    prix: 10,
-    devise: "€",
-    couverture: "images/chants-saheliens-des-damnes.jpg", // déposez l'image dans le dossier images/
-    resume:
-      "Essai qui adapte la Divine Comédie de Dante au contexte sahélien.",
-    disponible: true
-  }
 
-  // ----- MODÈLE POUR UN NOUVEAU LIVRE -----
-  // 1) ajoutez une virgule après l'accolade fermante du livre précédent
-  // 2) copiez le bloc ci-dessous (sans les //) et remplissez-le
-  //
-  // {
-  //   id: "titre-en-minuscules-avec-tirets",
-  //   titre: "Titre du livre",
-  //   auteur: "Nom de l'auteur",
-  //   categorie: "Roman",
-  //   isbn: "978-...",
-  //   prix: 0,
-  //   devise: "€",
-  //   couverture: "images/nom-du-fichier.jpg",
-  //   resume: "Quelques lignes de présentation.",
-  //   disponible: true
-  // }
 ];
