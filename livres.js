@@ -1,62 +1,50 @@
 /* ==========================================================
-   ÉDITIONS SABAKÉ — Données du site
-   C'est le SEUL fichier à modifier pour mettre à jour le site :
-   1) les coordonnées de la maison d'édition (bloc SABAKE)
-   2) la liste des livres (tableau LIVRES)
-   Attention : gardez les guillemets "..." et les virgules.
+   ÉDITIONS SABAKÉ — données du catalogue
+   Pour ajouter un livre : copiez un bloc { ... } dans LIVRES,
+   changez les champs, puis enregistrez le fichier sur GitHub.
+   Catégories autorisées : Roman, Poésie, Essai, Jeunesse, Culture
    ========================================================== */
 
 const SABAKE = {
   nom: "Éditions Sabaké",
-  signature: "Littératures africaines",
-
-  // Coordonnées officielles
+  ligne: "Littératures africaines",
   email: "sabake.ed.livre@gmail.com",
-  telephone: "+223 70 73 99 99",   // laisser "" pour ne pas l'afficher
-  whatsapp: "",           // numéro international sans + ni espaces, ex. "22300000000"
-  adresse: "",            // ex. "Bamako, Mali"
-  facebook: "https://web.facebook.com/profile.php?id=61595759910136",
-  instagram: "",          // lien complet de votre compte, ou ""
-
-  // Adresse du site (utile pour le référencement)
-  siteUrl: "https://sigame13.github.io/sabake-catalogue/"
+  telephone: "+223 70 73 99 99",
+  whatsapp: "22370739999", // numéro sans « + » ni espaces
+  facebook: "https://web.facebook.com/profile.php?id=61595759910136"
 };
 
 const CATEGORIES = ["Roman", "Poésie", "Essai", "Jeunesse", "Culture"];
 
-/* ----------------------------------------------------------
-   LISTE DES LIVRES
-   Pour ajouter un livre : copiez un bloc { ... }, collez-le
-   dans la liste, séparé par une virgule, puis modifiez-le.
-
-   Champs obligatoires : titre, auteur, categorie, resume
-   Champs facultatifs  : couverture, couleur, annee, pages,
-                         isbn, prix, disponible
-
-   - categorie : une des valeurs de CATEGORIES ci-dessus
-   - couverture : chemin de l'image, ex. "images/mon-livre.jpg"
-                  (sans image, une couverture typographique
-                  est générée automatiquement)
-   - couleur : "brun", "or", "olive" ou "bleu" (couverture générée)
-   - prix : texte libre, ex. "5 000 FCFA" (sinon laisser "")
-   - disponible : true ou false
-   ---------------------------------------------------------- */
-
 const LIVRES = [
   {
+    id: "chants-saheliens-des-damnes",
     titre: "Les Chants sahéliens des Damnés",
     auteur: "Dr Sigame Boubacar Maïga",
     categorie: "Essai",
-    resume: "Une adaptation de La Divine Comédie de Dante Alighieri, transposée dans les réalités contemporaines du Sahel. Entre mémoire, éthique et force du libre arbitre, l'ouvrage explore les tourments, les espoirs et les crises d'un continent en pleine mutation, dans une méditation universelle sur la condition humaine et la quête de justice.",
-    couverture: "images/les-chants-saheliens-des-damnes.jpg",
-    couleur: "brun",
-    annee: "",
-    pages: "",
     isbn: "978-99952-942-8-1",
-    prix: "10 euros",
+    prix: 10,
+    devise: "€",
+    couverture: "images/chants-saheliens-des-damnes.jpg", // déposez l'image dans le dossier images/
+    resume:
+      "Essai qui adapte la Divine Comédie de Dante au contexte sahélien.",
     disponible: true
-  },
+  }
 
-  // Pour ajouter un autre livre : copiez le bloc ci-dessus, collez-le ici
-  // (sans oublier la virgule), puis modifiez les informations.
+  // ----- MODÈLE POUR UN NOUVEAU LIVRE -----
+  // 1) ajoutez une virgule après l'accolade fermante du livre précédent
+  // 2) copiez le bloc ci-dessous (sans les //) et remplissez-le
+  //
+  // {
+  //   id: "titre-en-minuscules-avec-tirets",
+  //   titre: "Titre du livre",
+  //   auteur: "Nom de l'auteur",
+  //   categorie: "Roman",
+  //   isbn: "978-...",
+  //   prix: 0,
+  //   devise: "€",
+  //   couverture: "images/nom-du-fichier.jpg",
+  //   resume: "Quelques lignes de présentation.",
+  //   disponible: true
+  // }
 ];
